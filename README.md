@@ -89,7 +89,6 @@ Bank-Management-System/
 2. Import the project into Eclipse, IntelliJ IDEA, or VS Code.
 3. Open `BankApplication.java`.
 4. Run the `main()` method.
-
 ## 📊 Application Menu
 
 1. Create Account
