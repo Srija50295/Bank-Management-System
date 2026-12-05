@@ -56,18 +56,21 @@ Bank-Management-System/
 
 ## How to Run
 
-### Using an IDE
-1. Import or open this project in Eclipse, IntelliJ IDEA, or another Java IDE.
-2. Make sure JDK 21 (or compatible) is configured.
-3. Run `main.BankApplication`.
+## 🚀 How to Run
 
-### Using Command Prompt / Terminal
-Run these commands from the project root:
+### Option 1: Via Terminal / Command Line
 
-```bash
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Srija50295/Bank-Management-System.git
+   cd Bank-Management-System
+2. Compile the source files:
 javac -d out src/model/*.java src/service/*.java src/main/*.java
+
+3.Run the Application:
 java -cp out main.BankApplication
-```
+
 
 ## Application Menu
 1. Create Account
