@@ -27,19 +27,25 @@ A console-based Bank Management System developed using Core Java and Object-Orie
 
 ## Project Structure
 ```text
-src/
-├── main/
-│   └── BankApplication.java
-├── model/
-│   ├── BankAccount.java
-│   ├── Customer.java
-│   ├── SavingsAccount.java
-│   ├── CurrentAccount.java
-│   └── Transaction.java
-└── service/
-    ├── BankService.java
-    └── BankServiceImpl.java
-```
+Bank-Management-System/
+│
+├── src/
+│   ├── main/
+│   │   └── BankApplication.java
+│   │
+│   ├── model/
+│   │   ├── BankAccount.java
+│   │   ├── Customer.java
+│   │   ├── SavingsAccount.java
+│   │   ├── CurrentAccount.java
+│   │   └── Transaction.java
+│   │
+│   └── service/
+│       ├── BankService.java
+│       └── BankServiceImpl.java
+│
+├── .gitignore
+└── README.md
 
 ## Account Rules
 - Savings Account: minimum balance of ₹1,000.
