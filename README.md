@@ -78,4 +78,5 @@ java -cp out main.BankApplication
 This is an in-memory console application. Account and transaction data are cleared when the application is closed. It does not currently use a database.
 
 ## Author
-Add your name and GitHub profile link here.
+Naluvala Srija
+ [@Srija50295](https://github.com/Srija50295)
