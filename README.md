@@ -2,7 +2,8 @@
 
 A console-based Bank Management System developed using Core Java and Object-Oriented Programming concepts.
 
-## Features
+## 🌟 Features
+
 - Create Savings and Current accounts
 - View all bank accounts
 - Search accounts
@@ -12,14 +13,16 @@ A console-based Bank Management System developed using Core Java and Object-Orie
 - View transaction history
 - Validate customer details and transaction amounts
 
-## Technologies
+## 🛠️ Technologies
+
 - Java 21
 - Core Java
 - Object-Oriented Programming
 - Collections Framework (`Map`, `LinkedHashMap`, `ArrayList`)
 - Java Date and Time API
 
-## OOP Concepts
+## 🏗️ OOP Concepts
+
 - **Encapsulation:** Account and customer data are kept private and accessed through methods.
 - **Inheritance:** SavingsAccount and CurrentAccount extend BankAccount.
 - **Abstraction:** BankAccount defines common account behaviour.
@@ -49,7 +52,7 @@ Bank-Management-System/
 └── README.md
 ```
 
-## Account Rules
+## 📋 Account Rules
 
 - Savings Account: minimum balance of ₹1,000.
 - Current Account: overdraft limit of ₹5,000.
@@ -57,37 +60,37 @@ Bank-Management-System/
 - Email address must have a valid format.
 - Transaction amounts must be greater than zero.
 
-🚀 How to Run
+## 🚀 How to Run
 
- Option 1: Via Terminal / Command Line
+### Option 1: Via Terminal / Command Line
 
-1. Clone the repository:
+1. **Clone the repository:**
 
    ```bash
    git clone https://github.com/Srija50295/Bank-Management-System.git
    cd Bank-Management-System
    ```
 
-2. Compile the source files:
+2. **Compile the source files:**
 
    ```bash
    javac -d out src/model/*.java src/service/*.java src/main/*.java
    ```
 
-3. Run the Application:
+3. **Run the Application:**
 
    ```bash
    java -cp out main.BankApplication
    ```
 
-Option 2: Via IDE
+### Option 2: Via IDE
 
 1. Clone or download the repository.
 2. Import the project into Eclipse, IntelliJ IDEA, or VS Code.
 3. Open `BankApplication.java`.
 4. Run the `main()` method.
 
-📊 Application Menu
+## 📊 Application Menu
 
 1. Create Account
 2. View All Accounts
@@ -99,12 +102,12 @@ Option 2: Via IDE
 8. Transaction History
 9. Exit
 
-📝 Note
+## 📝 Note
 
 This is an in-memory console application. Account and transaction data are cleared when the application is closed. It does not currently use a database.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Naluvala Srija
+**Naluvala Srija**
 
-GitHub: [@Srija50295](https://github.com/Srija50295)om/Srija50295)
+GitHub: [@Srija50295](https://github.com/Srija50295)
